@@ -1,3 +1,0 @@
-An open source videoGame project powered by Unreal Engine that is ready to be developed by any indie developer or level designer who want to join and create a part!
-The prototype is created by Amir Olphat and became open source to be developed publicly. So fetch the project and look around. Then create your idea and send pull request to the only repository. Or if you can't, just talk with me about your ideas.
-Any kind of cooperation in the development of this game, will result in financial feedback for you in the form of a commission from monthly revenue of in-app purchases. Clarification will be done as a document from the developer console on the store. The only way to settle monthly payments is through Tether. 
